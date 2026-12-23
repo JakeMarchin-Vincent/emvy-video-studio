@@ -1,0 +1,66 @@
+{
+  "format": "9x16",
+  "style": "hype",
+  "durationInSeconds": 14.5,
+  "showProgress": false,
+  "audio": {
+    "music": "music/drive-pulse.m4a",
+    "musicVolume": 0.55,
+    "autoSfx": true
+  },
+  "cta": "emvyai.com",
+  "endLine": "Start with one job",
+  "stickers": [
+    {
+      "at": 2.7,
+      "text": "do this first",
+      "x": 0.7,
+      "y": 0.2,
+      "rotate": 6
+    }
+  ],
+  "scenes": [
+    {
+      "kind": "bigword",
+      "start": 0,
+      "end": 2.2,
+      "text": "Stop *typing*"
+    },
+    {
+      "kind": "list",
+      "start": 2.2,
+      "end": 4.6,
+      "n": 1,
+      "text": "Quote *follow-ups*"
+    },
+    {
+      "kind": "list",
+      "start": 4.6,
+      "end": 7.0,
+      "n": 2,
+      "text": "Booking *replies*"
+    },
+    {
+      "kind": "list",
+      "start": 7.0,
+      "end": 9.4,
+      "n": 3,
+      "text": "Price *lists*"
+    },
+    {
+      "kind": "mock",
+      "start": 9.4,
+      "end": 12.0,
+      "text": "You *check*. You send.",
+      "mock": {
+        "type": "draft",
+        "to": "Sam Taylor",
+        "cps": 55,
+        "sendAt": 62,
+        "button": "Send",
+        "sentLabel": "Sent",
+        "text": "Hi Sam, thanks for asking. Our price list is attached. Happy to book you in."
+      }
+    }
+  ]
+}
